@@ -1,14 +1,13 @@
 import React, { Component } from 'react'
-import PropTypes from 'prop-types'   // ✅ ADDED
-
+import PropTypes from 'prop-types'  
 export class Navbar extends Component {
 
-  // ✅ FIXED: Define actual propTypes (or remove if not needed)
+  
   static propTypes = {
     title: PropTypes.string
   }
 
-  // ✅ DEFAULT VALUE (optional but good practice)
+ 
   static defaultProps = {
     title: 'News'
   }
@@ -19,7 +18,7 @@ export class Navbar extends Component {
         <nav className="navbar navbar-expand-lg navbar-dark bg-dark">
           <div className="container-fluid">
 
-            {/* ✅ FIXED: using prop instead of hardcoded text */}
+         
             <a className="navbar-brand" href="/">{this.props.title}</a>
 
             <button
@@ -37,7 +36,7 @@ export class Navbar extends Component {
             <div className="collapse navbar-collapse" id="navbarSupportedContent">
               <ul className="navbar-nav me-auto mb-2 mb-lg-0">
 
-                {/* ✅ FIXED: avoid href="#" */}
+                
                 <li className="nav-item">
                   <a className="nav-link active" aria-current="page" href="/">Home</a>
                 </li>
